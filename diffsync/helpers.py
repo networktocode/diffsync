@@ -389,6 +389,9 @@ class DiffSyncSyncer:  # pylint: disable=too-many-instance-attributes
             if parent_model:
                 parent_model.add_child(dst_model)
             self.dst_diffsync.add(dst_model)
+            # Log after insertion so processors can resolve the newly created object.
+            status, message = dst_model.get_status()
+            self.log_sync_status(self.action, status, message)
         elif self.action == DiffSyncActions.DELETE:
             if parent_model:
                 parent_model.remove_child(dst_model)
@@ -453,7 +456,9 @@ class DiffSyncSyncer:  # pylint: disable=too-many-instance-attributes
                 return (True, None)
             raise
 
-        self.log_sync_status(self.action, status, message)
+        # A returned create model is logged by sync_diff_element() after store insertion.
+        if self.action != DiffSyncActions.CREATE or not dst_model:
+            self.log_sync_status(self.action, status, message)
 
         return (True, dst_model)
 

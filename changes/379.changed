@@ -1,0 +1,1 @@
+Moved `log_sync_status` calls until after object creation.
