@@ -36,7 +36,7 @@ namespace.configure(
     {
         "diffsync": {
             "project_name": "diffsync",
-            "python_ver": "3.10",
+            "python_ver": "3.14",
             "local": is_truthy(os.getenv("INVOKE_DIFFSYNC_LOCAL", "false")),
             "image_name": "diffsync",
             "image_ver": os.getenv("INVOKE_DIFFSYNC_IMAGE_VER", "latest"),
@@ -266,10 +266,12 @@ def yamllint(context):
 def cli(context):
     """Enter the image to perform troubleshooting or dev work.
 
+    The local flag is set in the container, so `invoke` commands run there directly and do not start Docker again.
+
     Args:
         context (obj): Used to run specific commands
     """
-    dev = f"docker run -it -v {context.diffsync.pwd}:/local {context.diffsync.image_name}:{context.diffsync.image_ver} /bin/bash"
+    dev = f"docker run -it -e INVOKE_DIFFSYNC_LOCAL=True -v {context.diffsync.pwd}:/local {context.diffsync.image_name}:{context.diffsync.image_ver} /bin/bash"
     context.run(f"{dev}", pty=True)
 
 
@@ -331,14 +333,22 @@ def docs(context):
 @task(
     help={
         "version": "Version of diffsync to generate the release notes for.",
+        "date": "Date of the release (default: today).",
+        "keep": "Keep existing release notes files. Useful for testing. (default: False).",
     }
 )
-def generate_release_notes(context, version=""):
+def generate_release_notes(context, version="", date="", keep=False):
     """Generate Release Notes using Towncrier."""
     command = "poetry run towncrier build"
-    if version:
-        command += f" --version {version}"
-    else:
-        command += " --version `poetry version -s`"
+    if not version:
+        version = context.run("poetry version --short", hide=True).stdout.strip()
+    command += f" --version {version}"
+    if date:
+        command += f" --date {date}"
+    command += " --keep" if keep else " --yes"
+
+    version_major_minor = ".".join(version.split(".")[:2])
+    context.run(f"poetry run python development/bin/ensure_release_notes.py --version {version_major_minor}")
+
     # Due to issues with git repo ownership in the containers, this must always run locally.
     context.run(command)

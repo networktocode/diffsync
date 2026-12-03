@@ -4,7 +4,7 @@ about: Report a reproducible bug in the current release of diffsync
 ---
 
 ### Environment
-* Python version:  <!-- Example: 3.10 -->
+* Python version:  <!-- Example: 3.11 -->
 * diffsync version:  <!-- Example: 1.0.0 -->
 
 <!-- What did you expect to happen? -->
