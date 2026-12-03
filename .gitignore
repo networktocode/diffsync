@@ -136,6 +136,7 @@ dmypy.json
 
 # Editor
 .vscode/
+.idea/
 
 ### macOS ###
 # General
@@ -308,3 +309,4 @@ docs/CHANGELOG.md
 public
 /compose.yaml
 /dump.sql
+
