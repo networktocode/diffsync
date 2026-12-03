@@ -8,10 +8,22 @@ For example, it can be used to compare a list of devices from 2 inventory system
 
 DiffSync is at its most useful when you have multiple sources or sets of data to compare and/or synchronize, and especially if any of the following are true:
 
+<<<<<<< HEAD
 - If you need to repeatedly compare or synchronize the data sets as one or both change over time.
 - If you need to account for not only the creation of new records, but also changes to and deletion of existing records as well.
 - If various types of data in your data set naturally form a tree-like or parent-child relationship with other data.
 - If the different data sets have some attributes in common and other attributes that are exclusive to one or the other.
+=======
+<p align="center">
+  <img src="https://raw.githubusercontent.com/networktocode/diffsync/develop/docs/images/icon-diffsync.png" class="logo" height="200px">
+  <br>
+  <a href="https://github.com/networktocode/diffsync/actions"><img src="https://github.com/networktocode/diffsync/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+  <a href="https://diffsync.readthedocs.io/en/latest/"><img src="https://readthedocs.org/projects/diffsync/badge/"></a>
+  <a href="https://pypi.org/project/diffsync/"><img src="https://img.shields.io/pypi/v/diffsync"></a>
+  <a href="https://pypi.org/project/diffsync/"><img src="https://img.shields.io/pypi/dm/diffsync"></a>
+  <br>
+</p>
+>>>>>>> b52ddc9 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 
 ## Overview of DiffSync
 
@@ -52,9 +64,9 @@ A.sync_to(B)
 
 ## Documentation
 
-Full documentation for this library can be found over on the [Diffsync Docs](https://diffsync.readthedocs.io/) website:
+Full documentation for this library can be found over on the [Diffsync Docs](https://diffsync.readthedocs.io/en/latest/) website:
 
-- [User Guide](https://diffsync.readthedocs.io/en/latest/user/app_overview/) - Overview, Using the Library, Getting Started.
+- [User Guide](https://diffsync.readthedocs.io/en/latest/user/lib_overview/) - Overview, Using the Library, Getting Started.
 - [Administrator Guide](https://diffsync.readthedocs.io/en/latest/admin/install/) - How to Install, Configure, Upgrade, or Uninstall the Library.
 - [Developer Guide](https://diffsync.readthedocs.io/en/latest/dev/contributing/) - Extending the Library, Code Reference, Contribution Guide.
 - [Release Notes / Changelog](https://diffsync.readthedocs.io/en/latest/admin/release_notes/).
@@ -90,7 +102,7 @@ The command `invoke build` builds a docker container with all the necessary depe
 
 You can find all the Markdown source for the App documentation under the [`docs`](https://github.com/networktocode/diffsync/tree/develop/docs) folder in this repository. For simple edits, a Markdown capable editor is sufficient: clone the repository and edit away.
 
-If you need to view the fully-generated documentation site, you can build it with [MkDocs](https://www.mkdocs.org/). A container hosting the documentation can be started using the `invoke` commands (details in the [Development Environment Guide](https://diffsync/dev/dev_environment/#docker-development-environment)) on [http://localhost:8001](http://localhost:8001). Using this container, as your changes to the documentation are saved, they will be automatically rebuilt and any pages currently being viewed will be reloaded in your browser.
+If you need to view the fully-generated documentation site, you can build it with [MkDocs](https://www.mkdocs.org/). A container hosting the documentation can be started using the `invoke` commands (details in the [Development Environment Guide](https://diffsync.readthedocs.io/en/latest/dev/dev_environment/#docker-development-environment)) on [http://localhost:8001](http://localhost:8001). Using this container, as your changes to the documentation are saved, they will be automatically rebuilt and any pages currently being viewed will be reloaded in your browser.
 
 Any PRs with fixes or improvements are very welcome!
 

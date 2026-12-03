@@ -1,8 +1,18 @@
 [tool.poetry]
 name = "diffsync"
+<<<<<<< HEAD
 version = "2.2.3a0"
 description = "Library to easily sync/diff/update 2 different data sources"
 authors = ["Network to Code, LLC <info@networktocode.com>"]
+=======
+version = "0.1.0a0"
+description = "Library to easily sync/diff/update 2 different data sources"
+authors = ["Network to Code, LLC <opensource@networktocode.com>"]
+readme = "README.md"
+homepage = "https://diffsync.readthedocs.io/en/latest/"
+repository = "https://github.com/networktocode/diffsync"
+documentation = "https://diffsync.readthedocs.io/en/latest/"
+>>>>>>> b52ddc9 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 license = "Apache-2.0"
 readme = "README.md"
 homepage = "https://diffsync.readthedocs.io"
@@ -13,11 +23,12 @@ classifiers = [
     "Intended Audience :: Developers",
     "Development Status :: 5 - Production/Stable",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
 ]
+<<<<<<< HEAD
 include = [
     "CHANGELOG.md",
     "LICENSE",
@@ -36,43 +47,61 @@ typing-extensions = { version = ">=4.0.1", python = "<3.11" }
 
 [tool.poetry.extras]
 redis = ["redis"]
+=======
+
+packages = [
+    { include = "diffsync" },
+]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.15"
+click = "*"
+>>>>>>> b52ddc9 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 
 [tool.poetry.group.dev.dependencies]
-coverage = "*"
+coverage = "~7.15.4"
 pytest = "*"
 mock = "*"
+<<<<<<< HEAD
 pyyaml = ">= 6.0.1"
 pylint = "*"
 yamllint = "^1.35.1"
 invoke = "^2.2.0"
+=======
+pyyaml = "^6.0.1"
+pylint = "~4.0.6"
+yamllint = "~1.38.0"
+invoke = "~3.0.3"
+>>>>>>> b52ddc9 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 toml = "^0.10.2"
 attrs = "^23.2.0"
-towncrier = ">=23.6.0,<=24.8.0"
-ruff = "*"
+towncrier = "~25.8.0"
+ruff = "~0.16.2"
 Markdown = "*"
 
 [tool.poetry.group.docs.dependencies]
 # Rendering docs to HTML
-mkdocs = "1.6.1"
+mkdocs = "~1.6.1"
 # Embedding YAML files into Markdown documents as tables
-markdown-data-tables = "1.0.0"
+markdown-data-tables = "~1.0.0"
 # Render custom markdown for version added/changed/remove notes
-markdown-version-annotations = "1.0.1"
+markdown-version-annotations = "~1.0.1"
 # Automatically generate some files as part of mkdocs build
-mkdocs-gen-files = "0.5.0"
+mkdocs-gen-files = "~0.6.1"
 # Image lightboxing in mkdocs
-mkdocs-glightbox = "0.4.0"
+mkdocs-glightbox = "~0.5.2"
 # Use Jinja2 templating in docs - see settings.md
-mkdocs-macros-plugin = "1.3.7"
+mkdocs-macros-plugin = "~1.5.0"
 # Material for mkdocs theme
-mkdocs-material = "9.6.15"
+mkdocs-material = "~9.7.7"
 # Handle docs redirections
-mkdocs-redirects = "1.2.2"
+mkdocs-redirects = "~1.2.3"
 # Automatically handle index pages for docs sections
-mkdocs-section-index = "0.3.10"
+mkdocs-section-index = "~0.3.12"
 # Automatic documentation from sources, for MkDocs
-mkdocstrings = "0.27.0"
+mkdocstrings = "~1.0.6"
 # Python-specific extension to mkdocstrings
+<<<<<<< HEAD
 mkdocstrings-python = "1.13.0"
 griffe = "1.1.1"
 mypy = "*"
@@ -88,10 +117,18 @@ types-redis = "*"
 pytest-redis = "^2.4.0"
 types-requests = "^2.28.11.15"
 types-python-slugify = "^8.0.0.1"
+=======
+mkdocstrings-python = "~2.0.5"
+
+[tool.poetry.scripts]
+diffsync = 'diffsync.cli:main'
+
+
+>>>>>>> b52ddc9 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 
 [tool.ruff]
 line-length = 120
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = [
@@ -176,7 +213,7 @@ addopts = "-vv --doctest-modules -p no:warnings --ignore-glob='*mock*'"
 package = "diffsync"
 directory = "changes"
 filename = "docs/admin/release_notes/version_X.Y.md"
-template = "towncrier_template.j2"
+template = "development/towncrier_template.j2"
 start_string = "<!-- towncrier release notes start -->"
 issue_format = "[#{issue}](https://github.com/networktocode/diffsync/issues/{issue})"
 
