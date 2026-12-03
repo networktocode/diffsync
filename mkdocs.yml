@@ -1,16 +1,7 @@
 ---
 dev_addr: "127.0.0.1:8001"
-<<<<<<< HEAD
-<<<<<<< HEAD
-edit_uri: "edit/main/diffsync/docs"
-site_dir: "diffsync/static/diffsync/docs"
-site_name: "DiffSync Documentation"
-=======
-=======
->>>>>>> 5ce09ef (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 edit_uri: "edit/develop/docs"
 site_name: "Diffsync Documentation"
->>>>>>> b52ddc9 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 site_url: "https://diffsync.readthedocs.io/en/latest/"
 repo_url: "https://github.com/networktocode/diffsync"
 copyright: "Copyright &copy; The Authors"
