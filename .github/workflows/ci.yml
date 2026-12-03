@@ -106,6 +106,7 @@ jobs:
       - name: "Set up Docker Buildx"
         id: "buildx"
 <<<<<<< HEAD
+<<<<<<< HEAD
         uses: "docker/setup-buildx-action@b5ca514318bd6ebac0fb2aedd5d36ec1b5c232a2" # v3.10.0
       - name: "Build"
         uses: "docker/build-push-action@ca052bb54ab0790a636c9b5f226502c73d547a25" # v5.4.0
@@ -114,6 +115,11 @@ jobs:
       - name: "Build"
         uses: "docker/build-push-action@53b7df96c91f9c12dcc8a07bcb9ccacbed38856a"  # v7.3.0
 >>>>>>> b52ddc9 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+        uses: "docker/setup-buildx-action@37fe631027851001ddb9b187196cc803df7f5f0e"  # v4.3.0
+      - name: "Build"
+        uses: "docker/build-push-action@53b7df96c91f9c12dcc8a07bcb9ccacbed38856a"  # v7.3.0
+>>>>>>> 5ce09ef (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
         with:
           builder: "${{ steps.buildx.outputs.name }}"
           context: "./"
@@ -146,6 +152,7 @@ jobs:
         with:
           poetry-version: "2.1.3"
 <<<<<<< HEAD
+<<<<<<< HEAD
       - name: "Get image version"
         run: "echo INVOKE_DIFFSYNC_IMAGE_VER=`poetry version -s`-py${{ matrix.python-version }} >> $GITHUB_ENV"
       - name: "Set up Docker Buildx"
@@ -166,6 +173,8 @@ jobs:
             PYTHON_VER=${{ matrix.python-version }}
 =======
 >>>>>>> b52ddc9 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+>>>>>>> 5ce09ef (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
       - name: "Run Tests"
         run: "poetry run invoke pytest"
   changelog:

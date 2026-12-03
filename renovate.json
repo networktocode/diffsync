@@ -1,6 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
 <<<<<<< HEAD
+<<<<<<< HEAD
   "baseBranches": [
     "develop"
   ],
@@ -36,6 +37,8 @@
   "rangeStrategy": "in-range-only"
 }
 =======
+=======
+>>>>>>> 5ce09ef (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
   "packageRules": [
     {
       "description": "Supported Python versions are a deliberate project decision (pyproject constraint, classifiers, CI matrix, Dockerfile), so Renovate must not change them. Without this rule it rewrites the pyproject range to require only the newest Python.",
@@ -44,4 +47,7 @@
     }
   ]
 }
+<<<<<<< HEAD
 >>>>>>> b52ddc9 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+>>>>>>> 5ce09ef (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)

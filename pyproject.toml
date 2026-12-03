@@ -1,10 +1,13 @@
 [tool.poetry]
 name = "diffsync"
 <<<<<<< HEAD
+<<<<<<< HEAD
 version = "2.2.3a0"
 description = "Library to easily sync/diff/update 2 different data sources"
 authors = ["Network to Code, LLC <info@networktocode.com>"]
 =======
+=======
+>>>>>>> 5ce09ef (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 version = "0.1.0a0"
 description = "Library to easily sync/diff/update 2 different data sources"
 authors = ["Network to Code, LLC <opensource@networktocode.com>"]
@@ -12,7 +15,10 @@ readme = "README.md"
 homepage = "https://diffsync.readthedocs.io/en/latest/"
 repository = "https://github.com/networktocode/diffsync"
 documentation = "https://diffsync.readthedocs.io/en/latest/"
+<<<<<<< HEAD
 >>>>>>> b52ddc9 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+>>>>>>> 5ce09ef (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 license = "Apache-2.0"
 readme = "README.md"
 homepage = "https://diffsync.readthedocs.io"
@@ -28,6 +34,7 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
 ]
+<<<<<<< HEAD
 <<<<<<< HEAD
 include = [
     "CHANGELOG.md",
@@ -54,6 +61,14 @@ packages = [
 ]
 
 [tool.poetry.dependencies]
+=======
+
+packages = [
+    { include = "diffsync" },
+]
+
+[tool.poetry.dependencies]
+>>>>>>> 5ce09ef (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 python = ">=3.10,<3.15"
 click = "*"
 >>>>>>> b52ddc9 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
@@ -63,16 +78,22 @@ coverage = "~7.15.4"
 pytest = "*"
 mock = "*"
 <<<<<<< HEAD
+<<<<<<< HEAD
 pyyaml = ">= 6.0.1"
 pylint = "*"
 yamllint = "^1.35.1"
 invoke = "^2.2.0"
 =======
+=======
+>>>>>>> 5ce09ef (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 pyyaml = "^6.0.1"
 pylint = "~4.0.6"
 yamllint = "~1.38.0"
 invoke = "~3.0.3"
+<<<<<<< HEAD
 >>>>>>> b52ddc9 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+>>>>>>> 5ce09ef (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 toml = "^0.10.2"
 attrs = "^23.2.0"
 towncrier = "~25.8.0"
@@ -102,6 +123,7 @@ mkdocs-section-index = "~0.3.12"
 mkdocstrings = "~1.0.6"
 # Python-specific extension to mkdocstrings
 <<<<<<< HEAD
+<<<<<<< HEAD
 mkdocstrings-python = "1.13.0"
 griffe = "1.1.1"
 mypy = "*"
@@ -118,6 +140,8 @@ pytest-redis = "^2.4.0"
 types-requests = "^2.28.11.15"
 types-python-slugify = "^8.0.0.1"
 =======
+=======
+>>>>>>> 5ce09ef (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 mkdocstrings-python = "~2.0.5"
 
 [tool.poetry.scripts]
