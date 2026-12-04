@@ -3,8 +3,8 @@ name = "diffsync"
 version = "2.2.3a0"
 description = "Library to easily sync/diff/update 2 different data sources"
 authors = ["Network to Code, LLC <info@networktocode.com>"]
-license = "Apache-2.0"
 readme = "README.md"
+license = "Apache-2.0"
 homepage = "https://diffsync.readthedocs.io"
 repository = "https://github.com/networktocode/diffsync"
 documentation = "https://diffsync.readthedocs.io"
@@ -13,19 +13,23 @@ classifiers = [
     "Intended Audience :: Developers",
     "Development Status :: 5 - Production/Stable",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
 ]
+
 include = [
-    "CHANGELOG.md",
     "LICENSE",
     "README.md",
 ]
 
+packages = [
+    { include = "diffsync" },
+]
+
 [tool.poetry.dependencies]
-python = ">=3.10,<3.14"
+python = ">=3.11,<3.15"
 pydantic = "^2.0.0"
 structlog = ">= 20.1.0"
 packaging = ">= 21.3"
@@ -91,7 +95,7 @@ types-python-slugify = "^8.0.0.1"
 
 [tool.ruff]
 line-length = 120
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = [
@@ -176,7 +180,7 @@ addopts = "-vv --doctest-modules -p no:warnings --ignore-glob='*mock*'"
 package = "diffsync"
 directory = "changes"
 filename = "docs/admin/release_notes/version_X.Y.md"
-template = "towncrier_template.j2"
+template = "development/towncrier_template.j2"
 start_string = "<!-- towncrier release notes start -->"
 issue_format = "[#{issue}](https://github.com/networktocode/diffsync/issues/{issue})"
 

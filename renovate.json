@@ -1,36 +1,26 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "baseBranches": [
-    "develop"
-  ],
+  "extends": ["config:recommended"],
+  "baseBranchPatterns": ["develop"],
   "constraints": {
     "python": ">=3.10",
     "poetry": ">=1.1.14"
   },
-  "enabledManagers": [
-    "pip_requirements",
-    "poetry"
-  ],
-  "extends": [
-    "config:base"
-  ],
-  "labels": [
-    "dependencies"
-  ],
+  "enabledManagers": ["pip_requirements", "poetry"],
+  "labels": ["dependencies"],
+  "rangeStrategy": "in-range-only",
   "packageRules": [
     {
-      "matchDepTypes": [
-        "devDependencies"
-      ],
-      "matchUpdateTypes": [
-        "patch",
-        "minor"
-      ],
+      "matchManagers": ["poetry"],
+      "matchDepTypes": ["dev", "dev-dependencies"],
+      "matchUpdateTypes": ["patch", "minor"],
       "groupName": "Update development dependencies (non-major releases)",
-      "schedule": [
-        "before 5am on friday"
-      ]
+      "schedule": ["before 5am on friday"]
+    },
+    {
+      "description": "Supported Python versions are a deliberate project decision (pyproject constraint, classifiers, CI matrix, Dockerfile), so Renovate must not change them. Without this rule it rewrites the pyproject range to require only the newest Python.",
+      "matchDepNames": ["python"],
+      "enabled": false
     }
-  ],
-  "rangeStrategy": "in-range-only"
+  ]
 }

@@ -298,6 +298,7 @@ fabric.properties
 # Rando
 creds.env
 development/*.txt
+!development/towncrier_header.txt
 
 # Invoke overrides
 invoke.yml
@@ -308,3 +309,4 @@ docs/CHANGELOG.md
 public
 /compose.yaml
 /dump.sql
+/diffsync/static/*

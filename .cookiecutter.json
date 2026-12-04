@@ -23,7 +23,7 @@
             "pull_request_strategy": "update-or-create",
             "post_actions": [],
             "draft": false,
-            "baked_commit_ref": "5e993bc834a6e47f91ba8b03446af56ab741e0fb",
+            "baked_commit_ref": "531bef10feb7147e3348295112853d2de7f8cad3",
             "drift_managed_branch": "develop"
         }
     }
