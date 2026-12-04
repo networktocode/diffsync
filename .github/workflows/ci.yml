@@ -140,6 +140,8 @@ jobs:
         with:
           poetry-version: "2.1.3"
           poetry-install-options: "--with dev"
+      - name: "Install redis-server for pytest-redis"
+        run: "sudo apt-get update && sudo apt-get install -y --no-install-recommends redis-server"
       - name: "Run Tests"
         run: "poetry run invoke pytest"
   changelog:
