@@ -3,7 +3,7 @@
   "extends": ["config:recommended"],
   "baseBranchPatterns": ["develop"],
   "constraints": {
-    "python": ">=3.10",
+    "python": ">=3.11",
     "poetry": ">=1.1.14"
   },
   "enabledManagers": ["pip_requirements", "poetry"],
