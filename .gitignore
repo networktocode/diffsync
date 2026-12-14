@@ -136,6 +136,7 @@ dmypy.json
 
 # Editor
 .vscode/
+.idea/
 
 ### macOS ###
 # General
